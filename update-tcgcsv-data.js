@@ -3,7 +3,7 @@ const https = require("https");
 
 const outputPath = "tcgcsv-prices.json";
 const categoryId = 1;
-const groupIds = [2576, 17667];
+const groupIds = [2576, 17667, 24836];
 
 function download(url) {
   return new Promise((resolve, reject) => {
